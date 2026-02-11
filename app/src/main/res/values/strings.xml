@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Questions Barrage</string>
+    <string name="tv_enter_title">Enter Title:</string>
+    <string name="tv_add">Add</string>
+</resources>
